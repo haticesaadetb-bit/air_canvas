@@ -4,4 +4,6 @@ __pycache__/
 .ipynb_checkpoints/
 cizim_*.png
 .vscode/
-.venv311/.venv311/
+.venv311/
+.pytest_cache/
+
